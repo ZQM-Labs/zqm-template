@@ -4,7 +4,7 @@
 - Repository: `ZQM-Labs/zqm-template`
 - Brand context: ZQM Labs; verify actual ownership for shared or legacy components.
 - Visibility at installation: public.
-- Repository role: ZQM Labs repository. Establish its actual purpose and canonical ownership from README, source tree, ADRs, and current consumers before changing behavior or interfaces.
+- Repository role: Public canonical ZQM house template for shared Computing/Labs governance, community-health links, documentation conventions, and repository scaffolding; not every included workflow is automatically adopted by consumers.
 
 ## Institutional context
 This is a public repository: include only approved public information. Do not copy private institutional records, client data, internal architecture, private endpoints, or operational details here. Request authorized context from the owner if nonpublic decisions are needed.
@@ -25,3 +25,8 @@ This is a public repository: include only approved public information. Do not co
 - Confirm scope and behavior from current source, not the repository name alone.
 - Update docs/provenance when interfaces, schemas, datasets, procedures, or public claims change.
 - Report outcome, evidence, blockers, and next action.
+
+## Repository-specific operating boundaries
+- Preserve the documented split: this repository is canonical for shared governance/community-health/prose conventions, while CI/security templates and the vendored supply-chain scanner are canonicalized in `ZQM-Computing/zqm-github-templates`.
+- Verify downstream adoption and workflow enablement in each consumer; template presence is not proof that a repository enforces a control.
+- Keep private institutional policy, secrets, internal endpoints, and nonpublic implementation details out of this public template.
