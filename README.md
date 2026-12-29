@@ -73,10 +73,6 @@ new repo starts at the house standard.
 
 Use this template to create a new repository (GitHub 'Use this template'); no installation.
 
-## License
-
-MIT — see LICENSE.
-
 ## Validation
 
 The CI workflow runs `python scripts/check_docs.py` to check the root README,
@@ -92,3 +88,7 @@ The optional `.zqm-repo.yml` manifest records the canonical GitHub slug, display
 The checker uses only the Python standard library. It does not fetch external
 URLs or prove that external services are live; review deployment and external
 links separately when they are operationally important.
+
+## License
+
+MIT — see LICENSE.
